@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vendinhas.Views.ProdutosPageFolder.AdicionarProdutoPage"
+             xmlns:viewModel="clr-namespace:Vendinhas.ViewModel"
+             x:DataType="viewModel:AdicionarProdutoViewModel"
+             BackgroundColor="#F2F2F2">
+    
+    <ScrollView>
+        <Grid RowDefinitions="Auto, Auto, Auto, Auto" Margin="10" RowSpacing="20">
+            <Border StrokeShape="8" Padding="15" StrokeThickness="0" BackgroundColor="White">
+                <Grid ColumnDefinitions=".25*,.70*" RowDefinitions=".95*,.5*" ColumnSpacing="25" HorizontalOptions="Start">
+                    <!--Foto-->
+                    <Border WidthRequest="70" HeightRequest="70" StrokeShape="RoundRectangle 50" StrokeThickness="0" HorizontalOptions="End">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding OpenChooseImageCommand}"/>
+                        </Border.GestureRecognizers>
+                        <Grid>
+                            <Image Source="fotoeditarfotografia.jpg" Aspect="Fill"/>
+                            <Grid RowDefinitions="*,*,*,*" ColumnDefinitions="*,*,*" ColumnSpacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image Grid.RowSpan="3" Grid.ColumnSpan="2" Source="cameraicon.png" WidthRequest="30"/>
+                                <Image Grid.Row="2" Grid.Column="1" Grid.RowSpan="4" Grid.ColumnSpan="3" Source="picture.png" WidthRequest="15"/>
+
+                            </Grid>
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Column="1" StrokeShape="RoundRectangle 8" HorizontalOptions="Start" >
+                        <Image Source="{Binding SourceImage}" WidthRequest="105" HeightRequest="100" HorizontalOptions="Start"/>
+                    </Border>
+                    <Label Grid.Row="1" Text="Adicionar Foto" FontSize="10" Opacity="0.6" FontAttributes="Bold"/>
+                </Grid>
+
+            </Border>
+
+
+            <VerticalStackLayout Grid.Row="1" Spacing="10">
+
+                <Label Text="Nome do produto"/>
+                <Entry Text="{Binding Nome}" Placeholder="Nome do produto" BackgroundColor="White"/>
+
+                <DatePicker Date="{Binding DataReggistroProduto}"/>
+
+            </VerticalStackLayout>
+
+            <Border Grid.Row="2" StrokeShape="RoundRectangle 8" StrokeThickness="0" BackgroundColor="#199052"
+                    MaximumWidthRequest="450" HeightRequest="45" HorizontalOptions="Center" Padding="10">
+
+                <Border.Shadow>
+                    <Shadow Radius="5" Offset="2,1" Brush="#13442A"/>
+                </Border.Shadow>
+
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding SaveAndGoBackCommand}"/>
+                </Border.GestureRecognizers>
+
+                <Label Text="Guardar O Produto" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White" FontAttributes="Bold"/>
+            </Border>
+
+            <Label Grid.Row="3" Text="{Binding InfoLucro}" TextColor="{Binding InfoLucroColor}" VerticalOptions="Center" HorizontalOptions="Center" 
+                       HorizontalTextAlignment="Justify"/>
+
+        </Grid>
+    </ScrollView>
+    
+</ContentPage>

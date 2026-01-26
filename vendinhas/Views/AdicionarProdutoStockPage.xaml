@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vendinhas.Views.AdicionarProdutoStockPage"
+             xmlns:viewModel="clr-namespace:Vendinhas.ViewModel"
+             x:DataType="viewModel:AdicionarProdutoStockViewModel"
+             Title="">
+
+    <ScrollView>
+        <Grid RowDefinitions="Auto, Auto, Auto, Auto" Margin="10" RowSpacing="20">
+            <VerticalStackLayout>
+                <Border WidthRequest="150" HeightRequest="200" StrokeShape="RoundRectangle 8">
+                    <Image Source="{Binding Produto.Foto}"/>
+                </Border>
+                <Label Text="{Binding Produto.Name}" FontSize="Large"/>
+            </VerticalStackLayout>
+            <VerticalStackLayout Grid.Row="1" Spacing="10">
+
+                <Label Text="Estoque"/>
+                <Entry Text="{Binding Quantidade}" Placeholder="Estoque Inicial do Produto" BackgroundColor="White" Keyboard="Numeric"/>
+
+                <Label Text="Preço do produto"/>
+                <HorizontalStackLayout>
+                    <Entry Placeholder="(EX:) Preço de uma Caixa" Text="{Binding Valor, StringFormat='{0:N2}'}" 
+                               BackgroundColor="White" Keyboard="Numeric"/>
+                    <Label Text="Kz"/>
+                </HorizontalStackLayout>
+
+                <Label Text="Preço Unitário do produto"/>
+                <HorizontalStackLayout>
+                    <Entry Text="{Binding ValorUnitario, StringFormat='{0:N2}'}" Placeholder="(EX:) Preço de cada Produto em uma Caixa" 
+                               BackgroundColor="White" Keyboard="Numeric"/>
+                    <Label Text="Kz"/>
+                </HorizontalStackLayout>
+
+                <Label Text="Preço da Venda"/>
+                <HorizontalStackLayout>
+                    <Entry Text="{Binding ValorVenda, StringFormat='{0:N2}'}" Placeholder="Preço da Venda" BackgroundColor="White" Keyboard="Numeric"/>
+                    <Label Text="Kz"/>
+                </HorizontalStackLayout>
+
+                <DatePicker Date="{Binding DataReggistroProduto}"/>
+
+            </VerticalStackLayout>
+
+            <Border Grid.Row="2" StrokeShape="RoundRectangle 8" StrokeThickness="0" BackgroundColor="#199052"
+                    MaximumWidthRequest="450" HeightRequest="45" HorizontalOptions="Center" Padding="10">
+
+                <Border.Shadow>
+                    <Shadow Radius="5" Offset="2,1" Brush="#13442A"/>
+                </Border.Shadow>
+
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding AdicionarProduosCommand}"/>
+                </Border.GestureRecognizers>
+
+                <Label Text="Guardar O Produto" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White" FontAttributes="Bold"/>
+            </Border>
+
+            <Label Grid.Row="3" Text="{Binding InfoLucro}" TextColor="{Binding InfoLucroColor}" VerticalOptions="Center" HorizontalOptions="Center" 
+                       HorizontalTextAlignment="Justify"/>
+
+        </Grid>
+    </ScrollView>
+</ContentPage>

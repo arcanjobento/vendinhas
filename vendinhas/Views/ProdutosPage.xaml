@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vendinhas.Views.ProdutosPage"
+             xmlns:view="clr-namespace:Vendinhas.ViewModel"
+             x:DataType="view:ProdutosPageViewModel"
+             xmlns:model="clr-namespace:Vendinhas.Data"
+             Title="">
+    <Grid RowDefinitions="Auto, *" RowSpacing="20" Padding="10">
+        <Grid ColumnDefinitions="*, Auto">
+            <SearchBar Placeholder="Buscar Produtos" MinimumWidthRequest="200" 
+                       MaximumWidthRequest="200"
+                       Text="{Binding TextSearch}"/>
+            
+            <Border Grid.Column="1" StrokeShape="RoundRectangle 6" Padding="5" BackgroundColor="#01A955" Stroke="#004924">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding GoToAddProdutoCommand}"/>
+                </Border.GestureRecognizers>
+                <HorizontalStackLayout Spacing="5">
+                    <Image Source="addicon.png"/>
+                    <Label Text="Adicionar" VerticalOptions="Center" />
+                </HorizontalStackLayout>
+            </Border>
+        </Grid>
+
+
+        <ActivityIndicator Grid.Row="1" HorizontalOptions="Center" 
+                       VerticalOptions="Center"
+                       IsRunning="{Binding Refreshing}" 
+                       IsVisible="{Binding RefreshingVisible}" 
+                       Color="{StaticResource Primary}" 
+                       Scale="2.0"/>
+        <Border Grid.Row="1" IsVisible="{Binding AbleToGo}" MaximumWidthRequest="550" StrokeShape="RoundRectangle 10" StrokeThickness="0" Padding="10" >
+            <CollectionView ItemsSource="{Binding ListaProdutos}" SelectionMode="Single" x:Name="ProdutosCollection" SelectedItem="{Binding SelectedProdutos}" >
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical"/>
+                </CollectionView.ItemsLayout>
+                <!-- desativar seleção -->
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="model:Produtos">
+                        <!-- tipagem ajuda no Release -->
+                        <Grid>
+                            <Border Margin="5" StrokeShape="RoundRectangle 10" Stroke="#859E92">
+                                
+
+                                <!-- Seu conteúdo do item -->
+                                <Grid ColumnDefinitions="Auto, *, Auto" RowDefinitions="Auto,Auto" ColumnSpacing="5" Margin="10">
+                                    <Border Grid.RowSpan="2" WidthRequest="65" HeightRequest="65" StrokeShape="RoundRectangle 50">
+                                        <Image Source="{Binding Foto}" />
+                                    </Border>
+                                    <Label Grid.Column="1" Text="{Binding Name}" FontSize="16" FontAttributes="Bold"/>
+                                    <Grid Grid.Column="1" Grid.Row="1" ColumnDefinitions="Auto, Auto" ColumnSpacing="5">
+                                        <Label Text="Registado em:" Opacity="0.6"/>
+                                        <Label Grid.Column="1" Text="{Binding DataRegistro, StringFormat='{0:dd/MM/yyyy}'}" Opacity="0.6"/>
+                                    </Grid>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Border>
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,130 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
+build_property._MvvmToolkitIsUsingWindowsRuntimePack = false
+build_property.CsWinRTComponent = 
+build_property.CsWinRTAotOptimizerEnabled = 
+build_property.CsWinRTAotWarningLevel = 
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.RootNamespace = Vendinhas
+build_property.ProjectDir = C:\C#\Maui\Vendinhas\Vendinhas\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/AdicionarProdutoStockPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.AdicionarProdutoStockPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\AdicionarProdutoStockPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\AdicionarProdutoStockPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/DetalhesProdutoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.DetalhesProdutoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\DetalhesProdutoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\DetalhesProdutoPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/EditarProdutoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.EditarProdutoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\EditarProdutoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\EditarProdutoPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/ListaProdutosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.ListaProdutosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ListaProdutosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ListaProdutosPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\MainPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/NewPage1.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.NewPage1.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\NewPage1.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\NewPage1.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/NovaVendaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.NovaVendaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\NovaVendaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\NovaVendaPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/ProdutosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.ProdutosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProdutosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProdutosPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/ProdutosPageFolder/AdicionarProdutoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.ProdutosPageFolder.AdicionarProdutoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProdutosPageFolder\AdicionarProdutoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProdutosPageFolder\AdicionarProdutoPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/ProdutosPageFolder/EstoqueProdutoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.ProdutosPageFolder.EstoqueProdutoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProdutosPageFolder\EstoqueProdutoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProdutosPageFolder\EstoqueProdutoPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/ProdutosPageFolder/PacotesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.ProdutosPageFolder.PacotesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProdutosPageFolder\PacotesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProdutosPageFolder\PacotesPage.xaml
+
+[C:/C\#/Maui/Vendinhas/Vendinhas/Views/RelatoriosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vendinhas.Views.RelatoriosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\RelatoriosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\RelatoriosPage.xaml

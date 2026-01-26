@@ -1,0 +1,4 @@
+# Ignorar pastas temporárias
+.vs/
+bin/
+obj/

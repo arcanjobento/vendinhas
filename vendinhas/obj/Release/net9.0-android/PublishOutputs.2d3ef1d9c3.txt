@@ -1,0 +1,3 @@
+C:\C#\Maui\Vendinhas\Vendinhas\bin\Release\net9.0-android\publish\com.companyname.vendinhas-Signed.apk
+C:\C#\Maui\Vendinhas\Vendinhas\bin\Release\net9.0-android\publish\com.companyname.vendinhas.apk
+C:\C#\Maui\Vendinhas\Vendinhas\bin\Release\net9.0-android\publish\_Microsoft.Android.Resource.Designer.dll

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vendinhas.Views.NovaVendaPage"
+             xmlns:viewModel="clr-namespace:Vendinhas.ViewModel"
+             xmlns:model="clr-namespace:Vendinhas.Model.ModelView"
+             x:DataType="viewModel:NovaVendaPageViewModel"
+             Title="">
+
+    <Grid RowDefinitions="Auto, *, Auto" RowSpacing="20" Margin="10" Padding="10">
+
+        <SearchBar Placeholder="Pesquise o Produto" MaximumWidthRequest="250" Text="{Binding TextSearch}"/>
+
+        <CollectionView Grid.Row="1" MaximumWidthRequest="450" ItemsSource="{Binding ListaProdutosCarrossel}"
+                        SelectedItem="{Binding ProdutoSelected}" SelectionMode="Single">
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Vertical" />
+            </CollectionView.ItemsLayout>
+            <CollectionView.EmptyView>
+                <Grid>
+                    <Label Text="Sem Produtos"/>
+                </Grid>
+            </CollectionView.EmptyView>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="model:ProdutosModel">
+                    <Grid>
+                        <Border Margin="5" StrokeShape="RoundRectangle 8" StrokeThickness="0">
+                            <Grid RowDefinitions="Auto,Auto, *" ColumnDefinitions="Auto,*,Auto" 
+                                      BackgroundColor="#E8EAEB" Padding="5" ColumnSpacing="8">
+                                <Border Grid.RowSpan="3" Stroke="#049FDC" StrokeShape="RoundRectangle 50"  
+                                            WidthRequest="45" HeightRequest="45" HorizontalOptions="Start">
+                                    <Image Source="{Binding Foto}"/>
+                                </Border>
+
+                                <Label Grid.Column="1" Grid.ColumnSpan="3" Text="{Binding Name}" FontAttributes="Bold" FontSize="16"/>
+
+                                <Grid  Grid.Column="1" Grid.Row="1" Grid.RowSpan="2" ColumnDefinitions="*,*" RowDefinitions="*,*">
+                                    <Grid ColumnDefinitions="Auto,Auto" Grid.RowSpan="2" ColumnSpacing="3">
+                                        <Label Text="Kz" Opacity="0.7"/>
+                                        <Label Grid.Column="1" Text="{Binding ValorVenda}" Opacity="0.7"/>
+                                    </Grid>
+                                    <Label  Grid.Column="1" Text="Quantidade"/>
+                                    <Label Grid.Column="1" Grid.Row="2" Text="{Binding TotalQuantidade}"  Opacity="0.7"/>
+                                </Grid>
+
+                            </Grid>
+
+                        </Border>
+
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Border Grid.Row="2" StrokeShape="RoundRectangle 10" Padding="10" Stroke="#26B64E" MaximumWidthRequest="400">
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center" Padding="10">
+                <Label Text="{Binding NomeProduto}" TextColor="Green" FontAttributes="Bold"/>
+                <HorizontalStackLayout Spacing="10">
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Quantidade"/>
+                        <HorizontalStackLayout>
+                            <Entry Text="{Binding Textquantidade}" Placeholder="Digite o Valor" MinimumWidthRequest="150"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Valor"/>
+                        <HorizontalStackLayout>
+                            <Entry Text="{Binding TextValor}" Placeholder="Digite o Valor" MinimumWidthRequest="150"/>
+                            <Label Text="Kz"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                </HorizontalStackLayout>
+
+                <Border HeightRequest="45" BackgroundColor="#26B64E" StrokeShape="RoundRectangle 8" StrokeThickness="0">
+                    <Border.Shadow>
+                        <Shadow Radius="5" Offset="2,1" Brush="#0D5220"/>
+                    </Border.Shadow>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding GuardarVendaCommand}"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="Concluir a Venda" TextColor="White" FontAttributes="Bold" 
+                               VerticalOptions="Center" HorizontalOptions="Center"/>
+                </Border>
+            </VerticalStackLayout>
+
+
+        </Border>
+
+    </Grid>
+</ContentPage>
