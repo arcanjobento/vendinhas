@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Vendinhas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+d4b18b02f4fcb3b158d4448134d88893ed2d7f26")]
 [assembly: System.Reflection.AssemblyProductAttribute("Vendinhas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Vendinhas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
