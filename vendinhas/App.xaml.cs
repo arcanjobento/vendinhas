@@ -7,6 +7,8 @@ namespace Vendinhas
         public App()
         {
             InitializeComponent();
+            Application.Current.UserAppTheme = AppTheme.Light; // ou AppTheme.Light
+
         }
 
         protected override Window CreateWindow(IActivationState? activationState)

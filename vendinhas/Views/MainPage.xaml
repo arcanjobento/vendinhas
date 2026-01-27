@@ -44,10 +44,11 @@
 
                 <VerticalStackLayout Spacing="10" Grid.Column="1">
                     <HorizontalStackLayout Spacing="5">
-                        <Label Text="De" FontAttributes="Bold" FontSize="16"/>
-                        <Label Text="{Binding Hoje, StringFormat='{0:dd/MM/yyyy}'}" FontAttributes="Bold" FontSize="16"/>
+                        <Label Text="{Binding Hoje, StringFormat='{0:MMMM/yyyy}'}" FontAttributes="Bold" FontSize="16"/>
+                        <!--
                         <Label Text="Até" FontAttributes="Bold" FontSize="16"/>
                         <Label Text="{Binding Amanha, StringFormat='{0:dd/MM/yyyy}'}" FontAttributes="Bold" FontSize="16"/>
+                    -->
                     </HorizontalStackLayout>
 
                     <Label Text="Resumo Rápido" FontAttributes="Bold" FontSize="16"/>
@@ -55,7 +56,7 @@
                     <Grid RowDefinitions="Auto, Auto, Auto, Auto" RowSpacing="5">
 
                         <Grid RowDefinitions="Auto, Auto">
-                            <Label Text="Venda do dia" FontSize="11"/>
+                            <Label Text="Venda do Mês" FontSize="11"/>
                             <Grid Grid.Row="1" ColumnDefinitions="*,*"
                               HorizontalOptions="Start" ColumnSpacing="5">
 
@@ -141,7 +142,7 @@
                                     <Label Grid.Column="1" Grid.ColumnSpan="3" Text="{Binding Nome}" FontAttributes="Bold" FontSize="16"/>
 
                                     <Grid Grid.Column="1" Grid.Row="2" ColumnDefinitions="Auto,Auto" ColumnSpacing="3">
-                                        <Label Text="Kz" Opacity="0.7"/>
+                                        <Label Text="Quant. Vendida" Opacity="0.7"/>
                                         <Label Grid.Column="1" Text="{Binding QunatidadeVendido}" Opacity="0.7"/>
                                     </Grid>
 

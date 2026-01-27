@@ -24,6 +24,9 @@ namespace Vendinhas.ViewModel
         decimal vendasDiária;
 
         [ObservableProperty]
+        decimal vendasMensal;
+
+        [ObservableProperty]
         DateTime hoje;
 
         [ObservableProperty]
