@@ -16,6 +16,7 @@ namespace Vendinhas
             Routing.RegisterRoute(nameof(AdicionarProdutoStockPage), typeof(AdicionarProdutoStockPage));
             Routing.RegisterRoute(nameof(DetalhesProdutoPage), typeof(DetalhesProdutoPage));
             Routing.RegisterRoute(nameof(AdicionarProdutoPage), typeof(AdicionarProdutoPage));
+            Routing.RegisterRoute(nameof(ProdutosPage), typeof(ProdutosPage));
         }
     }
 }

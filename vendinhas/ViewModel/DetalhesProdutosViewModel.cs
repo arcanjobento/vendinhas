@@ -64,7 +64,7 @@ namespace Vendinhas.ViewModel
             {
                 if (id == 0) return;
 
-                Produto = await _context.ProdutosDb.FirstOrDefaultAsync(p => p.Id == id);
+                Produto = await _context.ProdutosDb.AsNoTracking().FirstOrDefaultAsync(p => p.Id == id);
 
                 if (Produto != null)
                 {

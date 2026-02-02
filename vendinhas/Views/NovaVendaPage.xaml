@@ -17,8 +17,19 @@
                 <LinearItemsLayout Orientation="Vertical" />
             </CollectionView.ItemsLayout>
             <CollectionView.EmptyView>
-                <Grid>
-                    <Label Text="Sem Produtos"/>
+                <Grid RowDefinitions="Auto, Auto">
+                    <Label Text="Sem Produtos" FontAttributes="Bold" FontSize="18"/>
+                    <Border Grid.Row="1" HeightRequest="35" WidthRequest="160" StrokeShape="RoundRectangle 8" Padding="5" Stroke="DarkGreen"
+                            BackgroundColor="#17B890">
+                        <Border.Shadow>
+                            <Shadow Brush="#047d55" Radius="0.5" Opacity="0.8">
+                            </Shadow>
+                        </Border.Shadow>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToProdutosCommand}"/>
+                        </Border.GestureRecognizers>
+                        <Label Text=" + Adicionar Produtos" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    </Border>
                 </Grid>
             </CollectionView.EmptyView>
             <CollectionView.ItemTemplate>

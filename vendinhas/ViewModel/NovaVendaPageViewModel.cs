@@ -231,6 +231,12 @@ namespace Vendinhas.ViewModel
         }
 
         [RelayCommand]
+        async Task GoToProdutos()
+        {
+            await Shell.Current.GoToAsync(nameof(ProdutosPage));
+        }
+
+        [RelayCommand]
         async Task EliminarProduto(Produtos produtos)
         {
             var response = await Shell.Current.DisplayAlert("Eliminar Produto", $"Tem certeza que deseja eliminar {produtos.Name}?", "Sim", "Cancelar");

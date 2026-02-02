@@ -4,9 +4,21 @@ namespace Vendinhas.Views;
 
 public partial class NovaVendaPage : ContentPage
 {
-	public NovaVendaPage(NovaVendaPageViewModel vm)
+    NovaVendaPageViewModel vmI;
+    public NovaVendaPage(NovaVendaPageViewModel vm)
 	{
-		InitializeComponent();
+
+        InitializeComponent();
 		BindingContext = vm;
-	}
+        vmI = vm;
+
+    }
+    protected override void OnAppearing()
+    {
+        base.OnAppearing();
+
+
+        vmI.RecarregarLista();
+
+    }
 }

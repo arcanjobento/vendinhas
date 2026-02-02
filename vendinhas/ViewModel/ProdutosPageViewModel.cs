@@ -52,7 +52,7 @@ namespace Vendinhas.ViewModel
         [RelayCommand]
         async Task CarregarProdutos()
         {
-            var produtos = await _produtosContext.ProdutosDb.ToListAsync();
+            var produtos = await _produtosContext.ProdutosDb.AsNoTracking().ToListAsync();
             ListaProdutos.Clear();
 
             if (produtos.Count() == 0)
